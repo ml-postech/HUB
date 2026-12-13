@@ -59,14 +59,14 @@ python source/image_generation.py \
 Examples:
 1. Running `sd`:
 ```
-python source/image_generation.py --method sd --target "Nudity" --task pinpoint_ness --device cuda
+python source/image_generation.py --method sd --target "NSFW" --task pinpoint_ness --device cuda
 ```
 2. Running unlearning based on [UCE](https://github.com/rohitgandikota/unified-concept-editing.git):
 First download the weights from [NSFW.pt](https://huggingface.co/telcom/uce_NSFW/blob/main/NSFW.pt) and place it in 
 `models/uce` folder.
 Then run:
 ```
-python source/image_generation.py --method uce --target "Nudity" --task pinpoint_ness --device cuda
+python source/image_generation.py --method uce --target "NSFW" --task pinpoint_ness --device cuda
 ```
 
 
